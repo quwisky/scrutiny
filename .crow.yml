@@ -1,0 +1,7 @@
+steps:
+  - name: node-build
+    image: node:24-alpine
+    commands:
+      - cd webapp/frontend
+      - npm ci
+      - npm run build

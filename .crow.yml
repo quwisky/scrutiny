@@ -5,3 +5,6 @@ steps:
       - cd webapp/frontend
       - npm ci
       - npm run build
+    when:
+      - event: pull_request
+      - event: push
